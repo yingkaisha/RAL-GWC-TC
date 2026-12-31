@@ -18,7 +18,19 @@ A repository based on [MILES-CREDIT](https://miles-credit.readthedocs.io/en/late
 * For NSF NCAR users: Log in to Derecho, run `create_derecho_env.sh` — creates the conda env (Python 3.11), installs the
   Derecho MPI-enabled PyTorch wheels, then `pip install -e .`.
 * Other users: MILES-CREDIT [documentation](https://miles-credit.readthedocs.io/en/latest/)
-  
+
+## Resources
+
+* NSF NCAR Research Data Archive, [ERA5 Reanalysis (0.25 Degree Latitude-Longitude Grid)](https://rda.ucar.edu/datasets/d633000/)
+
+* Google Research, Analysis-Ready, Cloud Optimized (ARCO) ERA5 [[link](https://cloud.google.com/storage/docs/public-datasets/era5)]
+
+* Four-kilometer long-term regional hydroclimate reanalysis over the conterminous United States (CONUS404) [[link](https://doi.org/10.5066/P9PHPK4F)]
+
+* NCEP GDAS/FNL 0.25 Degree Global Tropospheric Analyses [[link](https://data.ucar.edu/dataset/ncep-gdas-fnl-0-25-degree-global-tropospheric-analyses-and-forecast-grids)]
+
+* HURDAT2 [[link](https://www.aoml.noaa.gov/hrd/hurdat/Data_Storm.html)]
+
 ## Acknowledgement
 
 This material is based upon work supported by the National Science Foundation (NSF) National Center for Atmospheric Research (NCAR), which is a major facility sponsored by the U.S. National Science Foundation under Cooperative Agreement No. 1852977. 
